@@ -1,51 +1,60 @@
-### <div align="center">Hi! I'm Aaron Abdul, future Telecommunications Engineer</div>  
-  
+<!-- ====================  HEADER  ==================== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3d59a1,100:7aa2f7&height=200&section=header&text=Aaron%20Abdul&fontSize=60&fontColor=c0caf5&animation=fadeIn&fontAlignY=38&desc=Telecommunications%20Engineer&descAlignY=58&descSize=18" alt="header" />
+</p>
 
-- 🌱 I’m currently working on my professional training practices about Event-Driven Architectures which includes ETL of real-time data and LoRa-based irrigation control systems.    
-  
+<p align="center">
+  <a href="https://github.com/aaron4a">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=7AA2F7&center=true&vCenter=true&width=600&lines=Event-Driven+Architectures+%E2%9A%A1;Real-time+ETL+pipelines+%F0%9F%93%A1;LoRa-based+irrigation+control+%F0%9F%8C%B1;Networking+%26+TCP%2FIP+nerd+%F0%9F%8C%90" alt="Typing SVG" />
+  </a>
+</p>
 
-- ❓ Ask me about anything related to networking and TCP/IP protocols  
-  
+---
 
-- 🧠 Data engineering, software development and DevOps enthusiast  
-  
+## 👨‍💻 About me
 
-<br/>  
+```python
+class AaronAbdul:
+    role        = "Telecommunications Engineer 🎓"
+    location    = "Argentina 🇦🇷"
+    working_on  = ["Event-Driven Architectures", "Real-time data ETL", "LoRa irrigation control"]
+    ask_me      = ["Networking", "TCP/IP protocols"]
+    passions    = ["Data Engineering", "Software Development", "DevOps"]
+```
 
+- 📡 Working on **Event-Driven Architectures**
+- ❓ Ask me about anything related to **networking** and **TCP/IP protocols**.
+- 🧠 **Data engineering**, **software development** and **DevOps** enthusiast.
 
-## My Skill Set  
-<table><tr><td valign="top" width="33%">
+---
 
+## 🛠️ Tech Stack
 
+<table align="center">
+  <tr>
+    <td align="center" width="50%"><b>⚙️ Backend & Infrastructure</b></td>
+    <td align="center" width="50%"><b>📊 Data, ML & Tools</b></td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=python,c,bash,linux,docker,kubernetes,ansible,git&perline=4&theme=dark" alt="backend skills" />
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=grafana,mysql,tensorflow,opencv,latex&perline=4&theme=dark" alt="data skills" />
+      <br/>
+      <img src="https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=influxdb&logoColor=white" alt="InfluxDB" />
+    </td>
+  </tr>
+</table>
 
-### Backend and Infrastructure  
-<div align="center">  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>  
-<a href="https://www.docker.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://kubernetes.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/kubernetes-icon.svg" alt="Kubernetes" height="50" /></a>  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
-<a href="https://www.ansible.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/ansible.png" alt="Ansible" height="50" /></a>  
-<a href="https://www.cprogramming.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/c-original.svg" alt="C" height="50" /></a>  
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/TCP%2FIP-1a1b27?style=for-the-badge&logo=cisco&logoColor=7aa2f7" alt="TCP/IP" />
+  <img src="https://img.shields.io/badge/Networking-1a1b27?style=for-the-badge&logo=cloudflare&logoColor=7aa2f7" alt="Networking" />
+  <img src="https://img.shields.io/badge/Cybersecurity%20basics-1a1b27?style=for-the-badge&logo=letsencrypt&logoColor=7aa2f7" alt="Cybersecurity" />
+  <img src="https://img.shields.io/badge/LoRa-1a1b27?style=for-the-badge&logo=semtech&logoColor=7aa2f7" alt="LoRa" />
+</p>
 
-</td><td valign="top" width="33%">
-
-
-
-### Other Skills  
-<div align="center">  
-<a href="https://grafana.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/grafana.png" alt="Grafana" height="50" /></a>  
-<a href="https://www.latex-project.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/latex.png" alt="LaTeX" height="50" /></a>  
-<a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="50" /></a>  
-<a href="https://www.tensorflow.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/tensorflow-icon.svg" alt="TensorFlow" height="50" /></a>  
-<a href="https://www.influxdata.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/influxdb.svg" alt="InfluxDB" height="50" /></a>  
-<a href="https://opencv.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/opencv-icon.svg" alt="OpenCV" height="50" /></a>  
-<a href="https://www.mysql.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="50" /></a>  
-</div>
-
-</td><td valign="top" width="33%">
-
-- TCP/IP protocols
-- Networking
-- Cibersecurity basics  
+<!-- ====================  FOOTER  ==================== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:3d59a1,100:1a1b27&height=120&section=footer" alt="footer" />
+</p>
